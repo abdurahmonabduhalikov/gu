@@ -1,0 +1,461 @@
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+list-style: none;
+text-decoration: none;
+}
+header{
+margin-left: 131px;
+margin-right: 131px}
+
+
+.navbar{
+display: flex;
+margin-top: 46px;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 91px;
+
+
+}
+ .words{
+display: flex;
+gap: 40px;
+
+ }
+ .list{
+font-family: Mulish;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #1F1534;
+
+ }
+ .list:focus{
+font-weight: 700;
+color: black;
+ }
+
+.big_box{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+
+
+
+
+}
+
+.a1{
+width: 421px;
+font-family: Mulish;
+font-weight: 700;
+font-size: 45px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+
+
+}
+.a2{
+width: 440px;
+    font-family: Mulish;
+font-weight: 300;
+font-size: 19px;
+leading-trim: NONE;
+line-height: 32px;
+letter-spacing: 0%;
+margin: 26px 0 35px 0;
+
+
+
+}
+button{
+width: 198px;
+height: 49px;
+angle: 0 deg;
+opacity: 1;
+top: 506.96px;
+left: 130px;
+border-radius: 55px;
+background-color:#458FF6 ;
+color: white;
+border: none;
+font-family: Mulish;
+font-weight: 700;
+font-size: 17px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+transition: all 0.3s ease-in-out;
+}
+
+button:hover{
+transition: all 0.3s ease-in-out;
+cursor: pointer;
+border: 1px solid #458FF6;
+background-color: white;
+color: #458FF6;
+
+
+}
+.box1{
+margin: 0px 131px 0 131px;
+justify-content: center;
+align-items: center;
+text-align: center;
+}
+.box1 >h1{
+
+    width: 212px;
+height: 57px;
+angle: 0 deg;
+opacity: 1;
+top: 736px;
+left: 628px;
+
+font-family: Mulish;
+font-weight: 700;
+font-size: 35px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+color: #000000;
+margin: 0 614px 0 614px;
+
+}
+.box1 >p{
+width: 952px;
+height: 60px;
+angle: 0 deg;
+opacity: 1;
+top: 854.55px;
+left: 256px;
+
+font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: center;
+margin: 62px 244px 36px 244px;
+color: #7D7987;
+
+}
+
+.card-container{
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;
+align-items: center;
+}
+
+
+
+
+
+
+.card-box{
+width: 380px;
+height: 380px;
+angle: 0 deg;
+opacity: 1;
+top: 951.77px;
+left: 143px;
+border-radius: 20px;
+background-color: #E7E7E7;
+transition: all 0.3s ease-in-out;
+}
+.card-box > h3{
+color: ;
+font-family: Mulish;
+font-weight: 700;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+width: 168px;
+height: 59px;
+angle: 0 deg;
+opacity: 1;
+top: 1153.89px;
+left: 184.09px;
+margin: 40px 170px 1px 41px;
+transition: all 0.3s ease-in-out;
+
+
+}
+
+.card-box >p{
+width: 280px;
+height: 88px;
+angle: 0 deg;
+opacity: 1;
+top: 1214.11px;
+left: 184.09px;
+font-family: Mulish;
+font-weight: 300;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+margin-bottom: 29px;
+transition: all 0.3s ease-in-out;
+margin-left: 41px;
+}
+
+
+
+.card-box >img{
+margin: 68px 244px 0 39px;
+
+
+}
+
+
+
+
+
+.card-box:hover{
+transition: all 0.3s ease-in-out;
+cursor: pointer;
+border: 1px solid ;
+background-color: #5A98F2;
+color: white;
+
+
+}
+
+.card-box >h3 :hover{
+transition: all 0.3s ease-in-out;
+cursor: pointer;
+border: 1px solid ;
+background-color: #5A98F2;
+color: white;
+
+
+}
+.card-box >p :hover{
+transition: all 0.3s ease-in-out;
+cursor: pointer;
+border: 1px solid ;
+background-color: #5A98F2;
+color: white;
+
+
+}
+.button{
+transition: all 0.3s ease-in-out;
+background-color: white;
+margin-top: 32px;
+border: 1px solid #458FF6;
+color: #458FF6;
+justify-content: center;
+text-align: center;
+margin-bottom: 76px;
+
+
+
+
+
+
+}
+.button:hover{
+transition: all 0.3s ease-in-out;
+cursor: pointer;
+border: 1px solid #458FF6;
+background-color: #458FF6;
+color: white;
+
+
+}
+.centre{
+font-family: Mulish;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+text-align: center;
+width: 536px;
+height: 74px;
+angle: 0 deg;
+opacity: 1;
+top: 1918px;
+left: 471px;
+color: black;
+margin-top: 76px;
+margin-bottom: 76px;
+}
+.box2{
+margin: 75px 131px 0 131px;
+justify-content: center;
+align-items: center;
+text-align: center;
+display: flex;
+
+
+}
+
+
+
+.box2 >img{
+width: 628px;
+height: 469px;
+angle: 0 deg;
+opacity: 1;
+top: 2067px;
+left: 130px;
+
+
+
+
+
+
+}
+.right{
+width: 435px;
+height: 396px;
+angle: 0 deg;
+opacity: 1;
+top: 2103.48px;
+left: 875px;
+border-radius: 55px;
+margin: 0 130px 0 117px ;
+
+
+}
+.right >h1{
+font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+width: 434px;
+height: 113px;
+angle: 0 deg;
+opacity: 1;
+top: 2103.48px;
+left: 875.02px;
+margin-bottom: 62px;
+
+
+
+
+}
+.right > p{
+ width: 434px;
+height: 121px;
+angle: 0 deg;
+opacity: 1;
+top: 2279.79px;
+left: 875.02px;
+
+font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 30px;
+letter-spacing: 0%;
+margin: 62px 131px 42px 0px;
+
+
+
+
+}
+.box3{
+margin: 152px 131px 0 131px;
+justify-content: center;
+align-items: center;
+text-align: center;
+width: 1180px;
+height: 782px;
+angle: 0 deg;
+opacity: 1;
+top: 2689px;
+left: 130px;
+
+
+}
+
+.box3 >h1{
+color: #000000;
+    width: 462px;
+height: 56px;
+angle: 0 deg;
+opacity: 1;
+top: 2689px;
+left: 489px;
+font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+justify-content: center;
+align-items: center;
+margin-left: 489px;
+margin-bottom: 109px;
+
+}
+.kayp{
+width: 1180px;
+height: 516px;
+angle: 0 deg;
+opacity: 1;
+top: 2855.17px;
+left: 130px;
+gap: 20px;
+
+
+}
+
+
+
+
+
+
+.kaypcha >img{
+width: 380px;
+height: 240px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 20px;
+
+
+
+
+}
+.kaypcha{
+
+
+
+
+}
+
+
+.kaypcha >h1{
+color: #000;
+width: 251px;
+height: 64px;
+angle: 0 deg;
+opacity: 1;
+top: 262px;
+left: 30px;
+font-family: Mulish;
+font-weight: 700;
+font-size: 21px;
+leading-trim: NONE;
+line-height: 32px;
+letter-spacing: 0%;
+margin: ;
+
+
+}
